@@ -4,4 +4,4 @@
 
 ### Classes
 
-- [GraphQLClient](graphqlclient.md)
+- [GraphQLClient](GraphQLClient.md)
