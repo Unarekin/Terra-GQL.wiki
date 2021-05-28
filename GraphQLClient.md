@@ -1,4 +1,4 @@
-[Terra GQL](./wiki)
+[Terra GQL](./)
 
 # Class: GraphQLClient
 
