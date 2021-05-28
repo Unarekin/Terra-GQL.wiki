@@ -6,43 +6,43 @@
 
 ### Constructors
 
-- [constructor](graphqlclient.md#constructor)
+- [constructor](GraphQLClient#constructor)
 
 ### Properties
 
-- [BearerToken](graphqlclient.md#bearertoken)
+- [BearerToken](GraphQLClient#bearertoken)
 
 ### Accessors
 
-- [CurrentUser](graphqlclient.md#currentuser)
-- [IsAuthenticated](graphqlclient.md#isauthenticated)
-- [Token](graphqlclient.md#token)
+- [CurrentUser](GraphQLClient#currentuser)
+- [IsAuthenticated](GraphQLClient#isauthenticated)
+- [Token](GraphQLClient#token)
 
 ### Methods
 
-- [Authenticate](graphqlclient.md#authenticate)
-- [CreateCharacter](graphqlclient.md#createcharacter)
-- [GetCharacterById](graphqlclient.md#getcharacterbyid)
-- [GetCharacters](graphqlclient.md#getcharacters)
-- [GetCharactersForCurrentUser](graphqlclient.md#getcharactersforcurrentuser)
-- [GetCharactersForUser](graphqlclient.md#getcharactersforuser)
-- [GetCluster](graphqlclient.md#getcluster)
-- [GetClusters](graphqlclient.md#getclusters)
-- [GetFaith](graphqlclient.md#getfaith)
-- [GetFaiths](graphqlclient.md#getfaiths)
-- [GetFeature](graphqlclient.md#getfeature)
-- [GetFeatures](graphqlclient.md#getfeatures)
-- [GetProfession](graphqlclient.md#getprofession)
-- [GetProfessions](graphqlclient.md#getprofessions)
-- [GetSpecies](graphqlclient.md#getspecies)
-- [Logout](graphqlclient.md#logout)
-- [RefreshCurrentUser](graphqlclient.md#refreshcurrentuser)
+- [Authenticate](GraphQLClient#authenticate)
+- [CreateCharacter](GraphQLClient#createcharacter)
+- [GetCharacterById](GraphQLClient#getcharacterbyid)
+- [GetCharacters](GraphQLClient#getcharacters)
+- [GetCharactersForCurrentUser](GraphQLClient#getcharactersforcurrentuser)
+- [GetCharactersForUser](GraphQLClient#getcharactersforuser)
+- [GetCluster](GraphQLClient#getcluster)
+- [GetClusters](GraphQLClient#getclusters)
+- [GetFaith](GraphQLClient#getfaith)
+- [GetFaiths](GraphQLClient#getfaiths)
+- [GetFeature](GraphQLClient#getfeature)
+- [GetFeatures](GraphQLClient#getfeatures)
+- [GetProfession](GraphQLClient#getprofession)
+- [GetProfessions](GraphQLClient#getprofessions)
+- [GetSpecies](GraphQLClient#getspecies)
+- [Logout](GraphQLClient#logout)
+- [RefreshCurrentUser](GraphQLClient#refreshcurrentuser)
 
 ## Constructors
 
 ### constructor
 
-\+ **new GraphQLClient**(`endpoint?`: *string*, `authToken?`: *string* \| () => *string*): [*GraphQLClient*](graphqlclient.md)
+\+ **new GraphQLClient**(`endpoint?`: *string*, `authToken?`: *string* \| () => *string*): [*GraphQLClient*](GraphQLClient)
 
 Creates a GraphQL client.
 
@@ -53,7 +53,7 @@ Creates a GraphQL client.
 | `endpoint` | *string* | "http://localhost:8080/graphql" | The URI to which to connect. |
 | `authToken` | *string* \| () => *string* | null | - |
 
-**Returns:** [*GraphQLClient*](graphqlclient.md)
+**Returns:** [*GraphQLClient*](GraphQLClient)
 
 Defined in: [index.ts:35](https://github.com/Unarekin/Terra-GQL/blob/84b7369/src/index.ts#L35)
 
